@@ -24,3 +24,4 @@ if __name__ == "__main__":
 
     results = vector_store.similarity_search("What is this document about?", k=1)
     print(results[0].page_content)
+    
